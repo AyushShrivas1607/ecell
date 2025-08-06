@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>COETA E-Cell</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f4f4f4;
+    }
+    header {
+      background: #90a3e2;
+      color: rgb(25, 12, 12);
+      padding: 1rem 0;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 10px;
+    }
+    nav a {
+      color: #0a0b0e;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d') center/cover no-repeat;
+      color: rgb(15, 21, 27);
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .hero h1 {
+      font-size: 3rem;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+      background: rgb(137, 176, 215);
+      margin-bottom: 20px;
+      border-radius: 8px;
+    }
+    .team {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: space-around;
+    }
+    .member {
+      background: #bbd768;
+      padding: 20px;
+      border-radius: 8px;
+      width: 200px;
+      text-align: center;
+    }
+    .member img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 10px;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #8b8be7;
+      border-radius: 5px;
+    }
+    form button {
+      padding: 10px 20px;
+      border: none;
+      background: #9870c1;
+      color: rgb(20, 16, 16);
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0a0b0f;
+      color: rgb(8, 7, 7);
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .team {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>COETA E-Cell</h2>
+    <nav>
+      <a href="#about">About</a>
+      <a href="file:///C:/Users/Dell/OneDrive/Desktop/web%20page/img.html">Team</a>
+      <a href="Event">Event</a>
+      <a href="file:///C:/Users/Dell/OneDrive/Desktop/web%20page/gallery.html">Gallery</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Ignite Innovation. Empower Entrepreneurs.</h1>
+    <p>The official Entrepreneurship Cell of COETA, Akola</p>
+  </div>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      The E-Cell at COETA encourages innovation and provides a platform for students to transform ideas into successful startups. We organize workshops, hackathons, and networking events that bridge the gap between academics and the entrepreneurial world.An E-Cell (Entrepreneurship Cell) is a student-led body in colleges or universities that promotes and nurtures entrepreneurial thinking among students. It organizes workshops, guest lectures, competitions, and mentorship programs to help aspiring entrepreneurs gain knowledge, develop skills, and connect with industry experts. E-Cells serve as a launchpad for future startups and innovators.
+    </p>
+  </section>
+
+  <section id="team">
+    <h2>Our Team</h2>
+    <div class="team">
+      <div class="member">
+        <img src=" " alt="Team Member">
+        <h3></h3>
+        <p>President</p>
+        <p>Sudnesh Nehere</p>
+      </div>
+      <div class="member">
+        <img src="" alt="Team Member">
+        <h3></h3>
+        <p>Vice President</p>
+        <p>Mohammad Tauhid</p>
+      </div>
+      <div class="member">
+        <img src="" alt="Team Member">
+        <h3></h3>
+        <p>Secretary & Speaker</p>
+        <p>Mariya Gandhi</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="return validateForm()">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 COETA E-Cell. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function validateForm() {
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      if (!name || !email || !message) {
+        alert("Please fill out all fields.");
+        return false;
+      }
+      alert("Message sent successfully!");
+      return true;
+    }
+  </script>
+</body>
+</html>
